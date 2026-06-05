@@ -1,0 +1,6 @@
+{
+  "name": "Dhaka Mental Hospital (DMH)",
+  "description": "Dhaka Mental Hospital (DMH) - Professional mental health care clinic in Dhaka offering therapy, counseling, psychiatric consultation, and compassionate psychiatric services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
